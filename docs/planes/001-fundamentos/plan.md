@@ -32,7 +32,7 @@ Fuera del alcance: lógica de negocio, esquema de base de datos, autenticación,
 | T001 | Raíz del monorepo pnpm y CI | implementador | [001](specs/001_raiz-y-ci.md) | CI en verde en la rama del plan | hecha |
 | T002 | Backend esqueleto con `/api/v1/salud` | implementador | [002](specs/002_backend-esqueleto.md) | `pnpm dev` backend levanta y responde `/api/v1/salud` | hecha |
 | T003 | Frontend y Electron esqueleto | implementador | [003](specs/003_frontend-electron-esqueleto.md) | `pnpm build` del frontend pasa; Electron abre la ventana en local | hecha |
-| T004 | Investigación de viabilidad Vinted y OpenCode | implementador | [004](specs/004_investigacion-viabilidad.md) | Informe con confirmado y no confirmado, y recomendación para sprint 2 | pendiente |
+| T004 | Investigación de viabilidad Vinted y OpenCode | implementador | [004](specs/004_investigacion-viabilidad.md) | Informe con confirmado y no confirmado, y recomendación para sprint 2 | en curso |
 | T005 | Tests de T002 y T003 | tester | [005](specs/005_tests.md) | Tests pasan en local y en CI | pendiente |
 | T006 | Revisión final del plan | revisor | [006](specs/006_revision.md) | Sin incumplimientos de spec ni de convenciones | pendiente |
 
