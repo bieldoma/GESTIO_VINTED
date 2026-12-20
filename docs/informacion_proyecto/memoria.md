@@ -2,10 +2,10 @@
 
 ## Estado
 
-**Base aprobada.**
+**Plan 001 completado. Repositorio listo para el sprint 2.**
 
 - Fecha: 2026-12-20
-- Plan activo: `plan/000-base`
+- Plan activo: ninguno (`plan/001-fundamentos` pendiente de fusión a `dev`).
 - Entrevista: bloques A a L cerrados.
 
 ## Historial de planes
@@ -13,6 +13,7 @@
 | Plan | Nombre | Estado | Fecha |
 | --- | --- | --- | --- |
 | 000 | Documentación base | aprobada | 2026-12-20 |
+| 001 | Fundamentos del proyecto | completado | 2026-12-20 |
 
 ## Pendientes conocidos
 

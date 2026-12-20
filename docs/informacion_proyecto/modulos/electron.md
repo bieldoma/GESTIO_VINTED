@@ -31,4 +31,4 @@ Requiere sesión del usuario.
 
 ## Estado actual
 
-Base definida. Implementación pendiente (plan 001).
+Esqueleto creado en el plan 001: ventana que carga `ORIGEN_WEB` en desarrollo o `frontend/dist/index.html`, sin acceso a Node desde el renderer. Distribución `.exe` y sesión persistente pendientes (sprint 2).

@@ -1,6 +1,6 @@
 # Plan 001 — Fundamentos del proyecto
 
-**Estado:** en curso
+**Estado:** completado
 **Fecha de aprobación:** 2026-12-20
 **Plan anterior:** [plan 000 — documentación base](../../informacion_proyecto/memoria.md) (cerrado, no se reabre)
 

@@ -32,4 +32,4 @@ Requiere sesión.
 
 ## Estado actual
 
-Base definida. Implementación pendiente (plan 001).
+Esqueleto creado en el plan 001: Vue 3 + Vite + TypeScript, Pinia, Router 4, Tailwind 4, proxy `/api` y ruta inicial que muestra el estado de salud. Pantallas y funcionalidades pendientes (sprint 2).

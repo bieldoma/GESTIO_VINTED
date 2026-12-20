@@ -41,4 +41,4 @@ Solo el usuario autenticado. La API key se configura en `.env`.
 
 ## Estado actual
 
-Base definida. Servicio de OpenCode pendiente de verificar (endpoints, visión, límites).
+Base definida. OpenCode investigado en el plan 001 (`docs/planes/001-fundamentos/informe-viabilidad.md`): API Zen confirmada con modelos multimodales y facturación por petición; pendiente fijar modelos, límites de coste e implementación (sprint 2).

@@ -36,4 +36,4 @@ Solo el usuario autenticado. Los datos de cada cuenta quedan filtrados por `cuen
 
 ## Estado actual
 
-Base definida. La viabilidad técnica de la integración con Vinted está pendiente de investigación (ver `docs/plan.md`).
+Base definida. Viabilidad investigada en el plan 001 (`docs/planes/001-fundamentos/informe-viabilidad.md`): la API oficial está restringida a empresas Pro en lista blanca; escenario adoptado: publicación asistida con confirmación humana. Implementación pendiente (sprint 2).
