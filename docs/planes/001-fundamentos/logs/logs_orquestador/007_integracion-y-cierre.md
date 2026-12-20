@@ -33,4 +33,6 @@ Integración en verde (local según log del tester y CI). Plan 001 marcado "comp
 
 ## Problemas y pendientes
 
-- `origin` no tiene rama `dev` (remoto creado vacío); el PR a `dev` requiere que la rama exista en remoto.
+- `origin` no tenía rama `dev` (remoto creado vacío). Se paró y se preguntó al usuario; autorizó crear `dev` en origin desde `fd0a996` (mismo commit que `main`/`dev` locales). Creada con la API de GitHub.
+- PR abierto: https://github.com/bieldoma/GESTIO_VINTED/pull/1 (`plan/001-fundamentos` → `dev`), sin auto-merge ni fusión, como pidió el usuario.
+- CI del commit de cierre `557c966`: run 50643267115 en success.
