@@ -1,0 +1,12 @@
+{
+  "name": "@gestio-vinted/electron",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "electron main.js"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}
