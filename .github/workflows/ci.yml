@@ -39,3 +39,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
       - run: pnpm test
+      - name: Instalar navegador de Playwright
+        run: pnpm --filter @gestio-vinted/tests exec playwright install --with-deps chromium
+      - name: Tests E2E
+        run: pnpm --filter @gestio-vinted/tests test:e2e
