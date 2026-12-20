@@ -34,7 +34,7 @@ Fuera del alcance: lógica de negocio, esquema de base de datos, autenticación,
 | T003 | Frontend y Electron esqueleto | implementador | [003](specs/003_frontend-electron-esqueleto.md) | `pnpm build` del frontend pasa; Electron abre la ventana en local | hecha |
 | T004 | Investigación de viabilidad Vinted y OpenCode | implementador | [004](specs/004_investigacion-viabilidad.md) | Informe con confirmado y no confirmado, y recomendación para sprint 2 | hecha |
 | T005 | Tests de T002 y T003 | tester | [005](specs/005_tests.md) | Tests pasan en local y en CI | hecha |
-| T006 | Revisión final del plan | revisor | [006](specs/006_revision.md) | Sin incumplimientos de spec ni de convenciones | en curso |
+| T006 | Revisión final del plan | revisor | [006](specs/006_revision.md) | Sin incumplimientos de spec ni de convenciones | reabierta (intento 2 de 3) |
 
 ## Modelos por rol
 
