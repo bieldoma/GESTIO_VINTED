@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - 'plan/**'
+  pull_request:
+    branches:
+      - dev
+
+jobs:
+  calidad:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: gestio
+          POSTGRES_PASSWORD: gestio
+          POSTGRES_DB: gestio_vinted_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      DATABASE_URL_TEST: postgres://gestio:gestio@localhost:5432/gestio_vinted_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.10
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm test
+      - name: Instalar navegador de Playwright
+        run: pnpm --filter @gestio-vinted/tests exec playwright install --with-deps chromium
+      - name: Tests E2E
+        run: pnpm --filter @gestio-vinted/tests test:e2e
